@@ -8,7 +8,7 @@
 
 ##  Project Introduction
 
-This project focuses on enhancing an existing educational board game used in Dutch social work training programs. The current board game — based on the Social Quality Theory — lets players step into real-world social cases and apply theoretical tools to solve them.
+This project focuses on enhancing an existing educational board game used in Dutch social work training programs. The current board game - based on the Social Quality Theory - lets players step into real-world social cases and apply theoretical tools to solve them.
 
 However, building such game cases is a highly manual process requiring hundreds of hours. Our goal is to **digitally innovate this creation process** through AI.
 
