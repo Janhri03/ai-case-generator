@@ -1,4 +1,4 @@
-# 🧠 AI Case Generator for Social Work Game
+#  AI Case Generator for Social Work Game
 
 **Client:** A. Kingma (Tweekracht)\
 **Institution:** Fontys ICT\
@@ -6,7 +6,7 @@
 
 ---
 
-## 📘 Project Introduction
+##  Project Introduction
 
 This project focuses on enhancing an existing educational board game used in Dutch social work training programs. The current board game — based on the Social Quality Theory — lets players step into real-world social cases and apply theoretical tools to solve them.
 
@@ -14,7 +14,7 @@ However, building such game cases is a highly manual process requiring hundreds 
 
 ---
 
-## 🎯 Assignment 1: AI Case Generator
+##  Assignment 1: AI Case Generator
 
 **Target Group:** Game designers & teachers at Tweekracht\
 **Main Goal:** Transform real-world case documents into playable game content using AI
@@ -30,7 +30,7 @@ However, building such game cases is a highly manual process requiring hundreds 
 - Generated playable case (including winning/failure conditions)
 - Human-like writing style aligned with original materials
 
-### 🔑 Requirements:
+###  Requirements:
 - Structured output matching the original board game format (6 steps, branching choices)
 - Easy-to-use interface for non-technical users
 - Dutch language support (planned), currently prototyped in English
@@ -38,32 +38,35 @@ However, building such game cases is a highly manual process requiring hundreds 
 
 ---
 
-## 🧱 Repository Layout
+## Repository layout
+```text
+ai-case-generator-app/             # Git repo root
+  README.md                        # This file
+  .gitignore                       # Ignore Swift/Flutter build files
+  docs/                            # Research docs, sprint logs, logic breakdowns
+    sprint-1-backlog.md
+    sprint-2-backlog.md
+    game-logic-rules.md
+  design/                          # AI visuals, Figma exports, UI sketches
+    persona-mockups/
+  cases/                           # Real-life input cases from client
+    skatepark/
+    pharmacy-case/
+  ios/                             # Xcode SwiftUI project (if chosen)
+  flutter/                         # Flutter app (if chosen)
+```
 
 
-ai-case-generator-app/
-│
-├── README.md                 # You're here
-├── docs/                     # Research, gameplay summaries, sprint logs
-│   └── sprint-1-backlog.md
-│   └── sprint-2-backlog.md
-│   └── game-logic-rules.md
-│
-├── design/                   # Design mockups, AI images, Figma exports
-│   └── persona-mockups/
-│
-├── cases/                    # Real-life case files from the client
-│   └── skatepark/
-│   └── pharmacy-case/
-│
-├── ios/                      # Xcode SwiftUI project (to be decided)
-├── flutter/                  # Flutter app (to be decided)
-│
-└── .gitignore
+> To clone this repo on another machine, use GitLab's Clone button (SSH/HTTPS), then follow platform-specific setup steps.
+
+**Open & build instructions**
+We will update this section once the development platform (Flutter or SwiftUI) is finalized. This will include local run commands and build tooling.
+
+> 📁 To clone this repo: use GitLab's Clone button (SSH or HTTPS) and pull to your local machine. Then open the `ios/` or `flutter/` project based on your chosen tech stack.
 
 ---
 
-## 🔀 Branching Strategy
+##  Branching Strategy
 
 We use short-lived, purpose-driven branches to maintain clarity and consistency:
 
@@ -74,7 +77,7 @@ We use short-lived, purpose-driven branches to maintain clarity and consistency:
 - `docs/` – markdown documents only (e.g. `docs/sprint-2-retro`)
 - `chore/` – setup, tooling, configs (e.g. `chore/add-eslint-config`)
 
-### ✅ Example Branch Names
+###  Example Branch Names
 
 feat/card-generator-logic
 fix/card-linking-bug
@@ -82,7 +85,7 @@ ui/card-style-updates
 docs/sprint-2-notes
 chore/update-readme
 
-### ✅ Example Commit Messages
+###  Example Commit Messages
 
 feat: implement card tag matching logic
 fix: resolve crash on step 5 replay
@@ -93,7 +96,7 @@ chore: add .gitignore for Figma exports
 
 ---
 
-## 🧪 Way of Working
+##  Way of Working
 
 - We use **Trello** for backlog, tasks, and sprint organization.
 - Each Trello card = one unit of work with clear deliverables.
@@ -104,7 +107,7 @@ chore: add .gitignore for Figma exports
 
 ---
 
-## 📱 Platform Notes
+##  Platform Notes
 
 | Feature               | Status                                |
 |-----------------------|----------------------------------------|
@@ -120,7 +123,7 @@ chore: add .gitignore for Figma exports
 ---
 
 
-## 🚀 Future Plans
+##  Future Plans
 
 - Finalize LLM selection and test structured generation
 - Add logic to generate 6-card flows with proper tags
