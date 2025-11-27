@@ -79,19 +79,19 @@ We use short-lived, purpose-driven branches to maintain clarity and consistency:
 
 ###  Example Branch Names
 
-feat/card-generator-logic
-fix/card-linking-bug
-ui/card-style-updates
-docs/sprint-2-notes
-chore/update-readme
+- feat/card-generator-logic
+- fix/card-linking-bug
+- ui/card-style-updates
+- docs/sprint-2-notes
+- chore/update-readme
 
 ###  Example Commit Messages
 
-feat: implement card tag matching logic
-fix: resolve crash on step 5 replay
-ui: adjust padding on choice buttons
-docs: add game rule explanation
-chore: add .gitignore for Figma exports
+- feat: implement card tag matching logic
+- fix: resolve crash on step 5 replay
+- ui: adjust padding on choice buttons
+- docs: add game rule explanation
+- chore: add .gitignore for Figma exports
 
 
 ---
